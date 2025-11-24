@@ -1,0 +1,26 @@
+Task 1 — Superstore E-commerce Dataset (cleaned)
+
+Rows after cleaning: 9994
+
+Total Sales: 2297200.8603
+Total Profit: 286397.0217
+Number of Orders: 5009
+Number of Unique Products: 1850
+Date Range: 2014-01-03 00:00:00 to 2017-12-30 00:00:00
+
+Top 10 Products by Sales:
+- Canon imageCLASS 2200 Advanced Copier: 61599.824
+- Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind: 27453.384000000002
+- Cisco TelePresence System EX90 Videoconferencing Unit: 22638.48
+- HON 5400 Series Task Chairs for Big and Tall: 21870.576
+- GBC DocuBind TL300 Electric Binding System: 19823.479
+- GBC Ibimaster 500 Manual ProClick Binding System: 19024.5
+- Hewlett Packard LaserJet 3310 Copier: 18839.686
+- HP Designjet T520 Inkjet Large Format Printer - 24" Color: 18374.895
+- GBC DocuBind P400 Electric Binding System: 17965.068
+- High Speed Automatic Electric Letter Opener: 17030.311999999998
+
+Top Categories by Sales:
+- Technology: 836154.033
+- Furniture: 741999.7953
+- Office Supplies: 719047.032
